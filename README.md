@@ -9,6 +9,9 @@ I craft content that transforms complex ideas into clear, human-centered narrati
 - **TopChiro – Elevating Care Beyond Health, Touching Lives Beyond Healthcare**  
   https://thehealthcareinsights.com/topchiro-elevating-care-beyond-health-touching-lives-beyond-healthcare/
 
+  - **Dr. Jean-Paul Ly: Reimagining Veterinary Care through a Holistic Lens with Safe, Effective, and  Affordable Solutions**
+  https://apacentrepreneur.asia/dr-jean-paul-ly/
+
 - **AI Technology and the Evolving Human Touch**  
   https://theglobalpreneur.com/ai-technology-and-the-evolving-human-touch/
 
@@ -20,6 +23,9 @@ I craft content that transforms complex ideas into clear, human-centered narrati
 
 - **How Meaningful Appraisals Can Transform Company Culture**  
   https://theglobalpreneur.com/how-meaningful-appraisals-can-transform-company-culture/
+
+- **Toff Lee: Redefining Technology Through Human-Centric Automation**
+  https://apacentrepreneur.asia/toff-lee/
 
 - **Angela Dotson – Pioneering Women's Health Innovation in the Med-Tech Space**
   https://thehealthcareinsights.com/angela-dotson-pioneering-womens-health-innovation-in-the-med-tech-space/
@@ -34,13 +40,13 @@ I craft content that transforms complex ideas into clear, human-centered narrati
   https://emeaentrepreneur.com/amy-detavis-unleashing-the-synergy-of-urban-nature-communion/
 
 - **The 5 AM Economy: Why the World’s Most Powerful Business Hours Belong to APAC**
-  https://apacentrepreneur.asia/the-5-am-economy/
-
-- **Dr. Jean-Paul Ly: Reimagining Veterinary Care through a Holistic Lens with Safe, Effective, and  Affordable Solutions**
-  https://apacentrepreneur.asia/dr-jean-paul-ly/
+  https://apacentrepreneur.asia/the-5-am-economy
 
 - **Frederic So: The Architect of Asia’s Food Ingredient Revolution**
   https://apacentrepreneur.asia/frederic-so/
+
+-**Michael Wood: The Unbreakable Model—From Cricket Dreams to Disrupting Global Insurance**
+  https://apacentrepreneur.asia/michael-wood/
 
  **Additional Writing Collections**
 
@@ -54,10 +60,10 @@ These collections represent a broader body of work spanning leadership, branding
 - **EMEA Entrepreneur – Market Insights**
    https://emeaentrepreneur.com/category/market-insights/
 
-- **EMEA Entrepreneur – Management**
+- **EMEA Entrepreneur – Leadership**
    https://emeaentrepreneur.com/category/management/
 
-- **APAC Entreprenur**
+- **APAC Entreprenur-Leadership**
    https://apacentrepreneur.asia/
 
 - **Entrepreneur Gulf**
