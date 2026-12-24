@@ -9,7 +9,7 @@ I craft content that transforms complex ideas into clear, human-centered narrati
 - **TopChiro – Elevating Care Beyond Health, Touching Lives Beyond Healthcare**  
   https://thehealthcareinsights.com/topchiro-elevating-care-beyond-health-touching-lives-beyond-healthcare/
 
-  - **Dr. Jean-Paul Ly: Reimagining Veterinary Care through a Holistic Lens with Safe, Effective, and  Affordable Solutions**
+- **Dr. Jean-Paul Ly: Reimagining Veterinary Care through a Holistic Lens with Safe, Effective, and  Affordable Solutions**
   https://apacentrepreneur.asia/dr-jean-paul-ly/
 
 - **AI Technology and the Evolving Human Touch**  
@@ -30,13 +30,13 @@ I craft content that transforms complex ideas into clear, human-centered narrati
 - **Angela Dotson – Pioneering Women's Health Innovation in the Med-Tech Space**
   https://thehealthcareinsights.com/angela-dotson-pioneering-womens-health-innovation-in-the-med-tech-space/
 
- - **Unleashing the Power of Storytelling in Personal Branding**
+- **Unleashing the Power of Storytelling in Personal Branding**
   https://theglobalpreneur.com/unleashing-the-power-of-story-telling-in-personal-branding/
 
- - **Timeless Excellence: Switzerland's Dominance in the Watch Industry**
+- **Timeless Excellence: Switzerland's Dominance in the Watch Industry**
   https://emeaentrepreneur.com/timeless-excellence-switzerlands-dominance-in-the-watch-industry/
 
--  **Amy DeTavis: Unleashing the Synergy of Urban-Nature Communion**
+- **Amy DeTavis: Unleashing the Synergy of Urban-Nature Communion**
   https://emeaentrepreneur.com/amy-detavis-unleashing-the-synergy-of-urban-nature-communion/
 
 - **The 5 AM Economy: Why the World’s Most Powerful Business Hours Belong to APAC**
@@ -45,7 +45,7 @@ I craft content that transforms complex ideas into clear, human-centered narrati
 - **Frederic So: The Architect of Asia’s Food Ingredient Revolution**
   https://apacentrepreneur.asia/frederic-so/
 
--**Michael Wood: The Unbreakable Model—From Cricket Dreams to Disrupting Global Insurance**
+- **Michael Wood: The Unbreakable Model—From Cricket Dreams to Disrupting Global Insurance**
   https://apacentrepreneur.asia/michael-wood/
 
  **Additional Writing Collections**
